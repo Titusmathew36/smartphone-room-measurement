@@ -1,0 +1,6 @@
+Read from Kaggle notebook output (interactive session, 05 Dec 2026, run stopped at 15:42 IST after 14 rooms; 42898447 failed: no laser points).
+DEPTH (per room = mean of its windows), A / B / C
+rooms 13 13 13; AbsRel_median 0.293 0.316 0.137; AbsRel_mean 0.326 0.346 0.155; delta125_mean 0.51 0.467 0.806; depth_scale_median 1.264 1.292 1.033; scale_off_more_than_10pct 13/13 13/13 3/13
+HEIGHT A / B / C / D
+rooms_with_height 10/13 9/13 4/13 9/13; median_abs_err_cm 114.8 112.3 23.0 116.0; mean_abs 107.1 100.9 33.0 98.8; sd_abs 51.6 52.7 36.2 42.2; mean_signed -49.8 -37.6 -33.0 -52.6; median_abs_pct 47.5 46.0 9.0 38.2; within5 0/10 1/9 1/4 0/9; within10 1/10 1/9 3/4 0/9; repeat_sd_cm_median 26.1 30.5 17.0 42.0
+TESTS: |height err| A vs B n9 d4.7 p0.4961; A vs D n9 d-15.0 p0.9102; sign test A_len_err>0 n13 median 54.1 p0.0002; B_len_err>0 n13 median 47.5 p0.0002; depth AbsRel A vs C n13 d0.156 p0.0002; B vs C n13 d0.173 p0.0002; A vs B n13 d0.013 p0.8926
